@@ -1,0 +1,1 @@
+>> conda activate C:\Users\1111\Desktop\gerativeAI\NLP\nlpenv
